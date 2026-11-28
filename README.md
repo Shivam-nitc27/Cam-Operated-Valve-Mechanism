@@ -140,7 +140,7 @@ The mechanism demonstrates the conversion of manual rotary input into controlled
 
 The complete project report is available here:
 
-[View Technical Report (PDF)](Report/Technical-Report.pdf)
+[View Technical Report (PDF)](Report/Technical_Report.pdf)
 
 The report documents the project introduction, problem statement, objectives, CAD model, engineering drawings, production procedure, final prototype, results and conclusion.
 
