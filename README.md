@@ -105,7 +105,7 @@ The final prototype was successfully fabricated and assembled.
 
 The mechanism demonstrates the conversion of manual rotary input into controlled vertical reciprocating motion. The cam profile produces the lifting action, while the spring provides the return movement.
 
-**Demonstration video:** [[Watch the working mechanism](Media/mechanism-demonstration.mp4)](https://github.com/Shivam-nitc27/Cam-Operated-Valve-Mechanism/blob/main/Media/mechanism-demonstration.mp4)
+**Demonstration video:** [Watch the working mechanism](Media/mechanism-demonstration.mp4)
 
 **Final prototype:** [View prototype image](Media/final-prototype.jpg)
 
