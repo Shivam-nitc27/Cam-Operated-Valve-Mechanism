@@ -107,7 +107,7 @@ The mechanism demonstrates the conversion of manual rotary input into controlled
 
 **Demonstration video:** [Watch the working mechanism](Media/mechanism-demonstration.mp4)
 
-**Final prototype:** [View prototype image](Media/final-prototype.jpg)
+**Final prototype:** [View prototype image](Media/Final-Model.jpg)
 
 ## 7. Results and Observations
 
